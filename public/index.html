@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Long-Tail Sentinel — an autonomous watchman for long-tail Solana tokens</title>
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">🛰️</div>
+    <div>
+      <h1>Long-Tail Sentinel</h1>
+      <p class="tagline">An autonomous agent that watches the Solana tokens nobody watches — and files a sourced incident brief the moment something material changes.</p>
+    </div>
+  </div>
+  <div class="watchbox">
+    <label class="switch">
+      <input type="checkbox" id="watchToggle" checked />
+      <span>Watch loop</span>
+    </label>
+    <span id="watchMeta" class="muted"></span>
+  </div>
+</header>
+
+<main>
+  <section class="card">
+    <h2>Watch a wallet</h2>
+    <form id="addForm" class="addform">
+      <input id="addressInput" type="text" placeholder="Paste any Solana wallet address…" autocomplete="off" spellcheck="false" />
+      <button type="submit" id="addBtn">Snapshot &amp; watch</button>
+      <button type="button" id="demoBtn" class="secondary">Load demo wallet</button>
+    </form>
+    <p id="formMsg" class="muted"></p>
+    <p class="hint">The agent snapshots the wallet's SPL holdings from Solana mainnet, prices them with CoinGecko onchain data, classifies the long-tail positions (Sentinel's own labels), then re-checks on the watch loop. Material changes — price moves, liquidity drops, positions appearing or vanishing — become incident briefs in the logbook below.</p>
+  </section>
+
+  <section id="wallets"></section>
+
+  <section class="card">
+    <div class="row-between">
+      <h2>Agent logbook — incident briefs</h2>
+      <span id="briefCount" class="muted"></span>
+    </div>
+    <div id="briefs" class="briefs"></div>
+  </section>
+</main>
+
+<footer>
+  <p>Market data by <a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">CoinGecko API</a> and the GeckoTerminal API (CoinGecko's onchain data). Holdings and balances come from the Solana public RPC (mainnet-beta). “Long-tail”, “deep-tail” and other risk labels are <strong>Sentinel's own classifications</strong>, computed by this product — they are not CoinGecko fields. Nothing here is financial advice.</p>
+</footer>
+
+<script src="/app.js"></script>
+</body>
+</html>
