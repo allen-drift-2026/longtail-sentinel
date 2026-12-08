@@ -1,0 +1,12 @@
+{
+  "name": "long-tail-sentinel",
+  "version": "1.0.0",
+  "description": "Autonomous watchman for long-tail Solana tokens: snapshots a wallet's holdings and files sourced incident briefs when something material changes.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}
