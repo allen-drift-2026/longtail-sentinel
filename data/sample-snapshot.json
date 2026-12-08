@@ -1,0 +1,1457 @@
+{
+  "wallet": "82gwEahKg2iP2FzeUaus74Jj4E8RGbZr6wgddhksXqWn",
+  "takenAt": "2026-12-07T04:29:54.658Z",
+  "solBalance": 0,
+  "solPriceUsd": 61.213483656,
+  "solValueUsd": 0,
+  "holdings": [
+    {
+      "mint": "SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH",
+      "name": "SNDK - Backpack Securities",
+      "symbol": "SNDK",
+      "balance": 0.01464,
+      "decimals": 6,
+      "priceUsd": 797.7783047456,
+      "valueUsd": 11.679474381475584,
+      "marketCapUsd": 6165230.73907382,
+      "fdvUsd": 885784.206850696,
+      "liquidityUsd": 248978.30951165076,
+      "volume24hUsd": 186443.358788795,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "long-tail",
+        "isLongTail": true,
+        "flags": []
+      }
+    },
+    {
+      "mint": "HiMSSzzwkZkrXJ4PGVJRdtfLaANeAztjjcgk5Dxe7Lwx",
+      "name": "Hims &amp; Hers Health - Backpack Securities",
+      "symbol": "HIMS",
+      "balance": 0.087525,
+      "decimals": 6,
+      "priceUsd": 14.6967367907,
+      "valueUsd": 1.2863318876060175,
+      "marketCapUsd": 321642.819968691,
+      "fdvUsd": 321642.819968691,
+      "liquidityUsd": 138578.63058627152,
+      "volume24hUsd": 46888.2239238618,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/HiMSSzzwkZkrXJ4PGVJRdtfLaANeAztjjcgk5Dxe7Lwx,2JSG1AQsS4kfev5xAfV9Re33rF8xvuzhnSUR7iGYpump,pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn,So11111111111111111111111111111111111111112",
+      "classification": {
+        "tier": "long-tail",
+        "isLongTail": true,
+        "flags": [
+          "micro cap ($321,643)"
+        ]
+      }
+    },
+    {
+      "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "name": "Pump",
+      "symbol": "PUMP",
+      "balance": 82.919412,
+      "decimals": 6,
+      "priceUsd": 0.002405436131,
+      "valueUsd": 0.19945734958607494,
+      "marketCapUsd": 843329534.957926,
+      "fdvUsd": 1968674005.25158,
+      "liquidityUsd": 14153697.80962089,
+      "volume24hUsd": 17460206.7844709,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/HiMSSzzwkZkrXJ4PGVJRdtfLaANeAztjjcgk5Dxe7Lwx,2JSG1AQsS4kfev5xAfV9Re33rF8xvuzhnSUR7iGYpump,pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn,So11111111111111111111111111111111111111112",
+      "classification": {
+        "tier": "established",
+        "isLongTail": false,
+        "flags": []
+      }
+    },
+    {
+      "mint": "2JSG1AQsS4kfev5xAfV9Re33rF8xvuzhnSUR7iGYpump",
+      "name": "Froll",
+      "symbol": "Froll",
+      "balance": 8000,
+      "decimals": 6,
+      "priceUsd": 0.000002593927553,
+      "valueUsd": 0.020751420424,
+      "marketCapUsd": null,
+      "fdvUsd": 2593.9275530452,
+      "liquidityUsd": 1685.2339518460633,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/HiMSSzzwkZkrXJ4PGVJRdtfLaANeAztjjcgk5Dxe7Lwx,2JSG1AQsS4kfev5xAfV9Re33rF8xvuzhnSUR7iGYpump,pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn,So11111111111111111111111111111111111111112",
+      "classification": {
+        "tier": "deep-tail",
+        "isLongTail": true,
+        "flags": [
+          "micro cap ($2,594)",
+          "very thin liquidity ($1,685)"
+        ]
+      }
+    },
+    {
+      "mint": "2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y",
+      "name": "Hantavirus",
+      "symbol": "HANTA",
+      "balance": 658.080291,
+      "decimals": 6,
+      "priceUsd": 0.00002527745075,
+      "valueUsd": 0.01663459214529817,
+      "marketCapUsd": 25261.0977142872,
+      "fdvUsd": 25261.0977142872,
+      "liquidityUsd": 17255.336143162036,
+      "volume24hUsd": 71.7155762253,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "deep-tail",
+        "isLongTail": true,
+        "flags": [
+          "micro cap ($25,261)",
+          "very thin liquidity ($17,255)"
+        ]
+      }
+    },
+    {
+      "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "name": "USD Coin",
+      "symbol": "USDC",
+      "balance": 0.008945,
+      "decimals": 6,
+      "priceUsd": 1.0008921411,
+      "valueUsd": 0.0089529802021395,
+      "marketCapUsd": 68925118675.4072,
+      "fdvUsd": 8182791071.18703,
+      "liquidityUsd": 301861163.62791216,
+      "volume24hUsd": 551751647.634922,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "established",
+        "isLongTail": false,
+        "flags": []
+      }
+    },
+    {
+      "mint": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "name": "Take-Two Interactive Software - Backpack Securities",
+      "symbol": "TTWO",
+      "balance": 0.000001,
+      "decimals": 6,
+      "priceUsd": 231.797987384,
+      "valueUsd": 0.000231797987384,
+      "marketCapUsd": 3494243.68675942,
+      "fdvUsd": 3492388.20599227,
+      "liquidityUsd": 1359132.9878275183,
+      "volume24hUsd": 1321749.58284136,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "long-tail",
+        "isLongTail": true,
+        "flags": []
+      }
+    },
+    {
+      "mint": "FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU",
+      "name": "promptbidder",
+      "symbol": "PROMPT",
+      "balance": 865298.96,
+      "decimals": 9,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.2549590929006512,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i",
+      "name": "Burnie Senders",
+      "symbol": "00",
+      "balance": 217.19,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 1.199320628407024,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik",
+      "name": "Flying Tesla Roadster",
+      "symbol": "FTR",
+      "balance": 4418.652795,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT",
+      "name": "Burnie Senders",
+      "symbol": "00",
+      "balance": 300,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.43415667058387253,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD",
+      "name": "Alchemist​ AI",
+      "symbol": "​ALCH​",
+      "balance": 1500,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 9.352984340539514,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q",
+      "name": "gib",
+      "symbol": "gib",
+      "balance": 759834.96,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 4.476463091446212,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU",
+      "name": "CyberLeek",
+      "symbol": "CYBERLEEK",
+      "balance": 441.971419,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 11882.827582962584,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs",
+      "name": "Minecraft Grandma Fund",
+      "symbol": "00",
+      "balance": 536,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.7157147901341109,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut",
+      "name": "APPLE",
+      "symbol": "APPLE",
+      "balance": 41,
+      "decimals": 9,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.872051594119668,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63",
+      "name": "Fullsend Community Coin",
+      "symbol": "Fullsend",
+      "balance": 18.14003,
+      "decimals": 9,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.36345774287920685,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa",
+      "name": "CyberLeek",
+      "symbol": "CYBERLEEK",
+      "balance": 1774.782565,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw",
+      "name": "P​WEASE",
+      "symbol": "​pwease",
+      "balance": 10800,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 12.444120793623254,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK",
+      "name": "unstable coin",
+      "symbol": "mɔ",
+      "balance": 52.63,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.43789204403344123,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9",
+      "name": "The White Whale",
+      "symbol": "00",
+      "balance": 17.4,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.5329777400884018,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k",
+      "name": "Burnie Senders",
+      "symbol": "mɔ",
+      "balance": 393.57,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.615690460559894,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN",
+      "name": "xAI Premium Token",
+      "symbol": "xAI",
+      "balance": 29.97,
+      "decimals": 9,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.6939320059646864,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr",
+      "name": "BarrelOfMemes",
+      "symbol": "BARREL",
+      "balance": 1051.06,
+      "decimals": 9,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 9.78470552418726,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh",
+      "name": "Effective Accelerationism",
+      "symbol": "e/acc",
+      "balance": 6547.539673,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.5968640319661005,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7",
+      "name": "The Big Trout",
+      "symbol": "00",
+      "balance": 317.1,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.5168942344851487,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon",
+      "name": "Temu",
+      "symbol": "Temu",
+      "balance": 108346.145272,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 5007.093190092675,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj",
+      "name": "Burnie Senders",
+      "symbol": "00",
+      "balance": 72.18,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.4579516959501979,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon",
+      "name": "MAKE DOGS GREAT AGAIN",
+      "symbol": "MDGA",
+      "balance": 81819.600766,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 6937.768231152554,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss",
+      "name": "PWEASE​",
+      "symbol": "pwease​",
+      "balance": 3721.355698,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 12.1005706545636,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A",
+      "name": "tsotchke",
+      "symbol": "TSOTCHKE",
+      "balance": 999,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.38231563146944125,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon",
+      "name": "TRUMPMOON",
+      "symbol": "TRUMPMOON",
+      "balance": 56036.760634,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 5010.732524035441,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX",
+      "name": "Trumposaurus Rex",
+      "symbol": "T-REX",
+      "balance": 458.222,
+      "decimals": 9,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.48168767366781845,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q",
+      "name": "unstable coin",
+      "symbol": "mɔ",
+      "balance": 40.16,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.43542671808480743,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN",
+      "name": "CyberLeek",
+      "symbol": "CYBERLEEK",
+      "balance": 2411.114578,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.292110887626487,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "name": "moonpig",
+      "symbol": "moonpig",
+      "balance": 316841.96,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 4.194731124916563,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/FYHf8ozLTW3VwzmX1XSDLrmDSFFt8bBuRPNSjTFXQWTU,68Awc1C5ZDfVcSeUgt7riK1SK75r4WLNGfuStySByj4i,5hKCLnDjop7QrRVF4qFo2ZUQj6F3matx5u2d5Nj4Guik,Sb9Ango8NhVA4RypogX55Vxk8GDq7nXoEkda4GGr4GT,4WVwTykkoG8JdeMyQwfFvAyNBwpRUZL9wKVLxzGhxRVD,5YDjPLQmEyxaiSrPTPBsvck7BiH8YAAKBJfnPSYfLM6q,EhMedwd8QFwWSvhGvfbmdPfymt1MSDATfmLGTWoyHBtU,EB5HDKmdpWX4o35iw1nFc19BKyxAFqEXoGG4YpbHVZAs,D7UShu6FG7J9rkhhJmbLwwiiCov7SHTKEdZHRuCQT7ut,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,91Ta9PkGZyeLH8MeCdHFBrLybpEPpNbqbP41F8zHfc63,63yvTyvAv7JEZXJSjj7QvsHzoA4obL1pUN9VVnTniXMa,AhDfyJ8vWDDbJ5oazCwrsi52FX5wjrpfA8ZBEMYEXzAw,Gpt9pjEfhQNi3H6o2Zo33kKYFKkRTMNk3b8sbX4GUxZK,BNnaMWa2HfixbtkadaYR1SBAEEsHQjPqChTkcP499Nz9,FebRBgc32QkLfzb9FfbCA6rVKjbKcMUAWN7cCdZtaf7k,EEYQ51qi7VX57aZVvHZ8q6FZbiBvPSbxJgbekFymEoUN,11mMsBwszvhEVxHUdPoNPyF7Gt7h6zorMiXfNB5ZmMr,7bP3GJVkCkKbtyttKX8z83KHKrqmPukbWLqmUMehRrPh,gPtXv6tDR428Y4CuByR1yaMTRbrjTWUcVZFxnKE1Qn7,EgRMoi6fzUHenbo69t68aujEQLr8yPNqXm1sR8urmoon,9UwDoWttU3byCXyE5nprqnvd5DVwmYNK9Zz6MhRhfAUj,6uNuMpjqWjvfRn8kC2cnXFPPdax1R1upJWwgrbdZmoon,88rAYTpvMgCfQhZSDjsmbQDtdUH3DUJBVX9Q6LHHq2ss,5TxrvLrFVnrpCmYPKYLfcBQ8wXor2vYGXgTGpzJuUy3A,5ZdqmoUZJaBitYCryyhTtVsPogxCyH9n993AjU8Mmoon,BmX37BRVp2GimbJ67mFpdSDA2zcqoTUVrq4sGCXAnREX,9KvPwUqSuvHcF1wNny8W2L6cPkzbAoBZatxndKX1q95q,6BqRA3EAwboPvL3Yp3FCQMJzZHDXvoj3kZ5aPonfiiSN,2fwvYPdFDP6PNxkUuETeyVUpojuHhpZLZUUZRLG9ZSRZ",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA",
+      "name": "Burnie Senders",
+      "symbol": "mɔ",
+      "balance": 298.74,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.6375558800161193,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx",
+      "name": "Retard Finder Coin",
+      "symbol": "​RFC​",
+      "balance": 1167.127502,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 9.311110827531392,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG",
+      "name": "Burnie Senders",
+      "symbol": "00",
+      "balance": 260.16,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.4364543307893974,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump",
+      "name": "MelonMask",
+      "symbol": "MASK",
+      "balance": 641.44,
+      "decimals": 9,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.2731185705622788,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72",
+      "name": "OIL",
+      "symbol": "OIL",
+      "balance": 27350,
+      "decimals": 9,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 2.559173133499488,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE",
+      "name": "Burnie Senders",
+      "symbol": "mɔ",
+      "balance": 289.08,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.42199067921913636,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR",
+      "name": "Make Aliens Great Again",
+      "symbol": "mɔ",
+      "balance": 52.91,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.42320314577626394,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX",
+      "name": "Scam Altman",
+      "symbol": "mɔ",
+      "balance": 167.52,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 2.1609362939351873,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY",
+      "name": "Fartcoin",
+      "symbol": "00",
+      "balance": 4.66,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.4285936463573291,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX",
+      "name": "Ralph Wiggum",
+      "symbol": "mɔ",
+      "balance": 575.75,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.4317338348791147,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW",
+      "name": "Burnie Senders",
+      "symbol": "mɔ",
+      "balance": 248.1,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.517595430518883,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv",
+      "name": "Eitherway",
+      "symbol": "mɔ",
+      "balance": 3.622,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.42900640690394054,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa",
+      "name": "BIGSHARK",
+      "symbol": "SHARK",
+      "balance": 49,
+      "decimals": 9,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.5488191589363798,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon",
+      "name": "DogeCock",
+      "symbol": "DOGECOCK",
+      "balance": 13846.264329,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 5004.11003248434,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS",
+      "name": "GoblinCoin",
+      "symbol": "mɔ",
+      "balance": 153.125,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.6754978245470447,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka",
+      "name": "Burnie Senders",
+      "symbol": "00",
+      "balance": 242.4,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.4219519829044148,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V",
+      "name": "BOOP",
+      "symbol": "BOOP",
+      "balance": 100597.58,
+      "decimals": 9,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 17.46438060431066,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4",
+      "name": "DarkSwap",
+      "symbol": "DARK",
+      "balance": 677.171327,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.46007816563670645,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk",
+      "name": "Launch Coin on Believe",
+      "symbol": "LAUNCHCOIN",
+      "balance": 59.04,
+      "decimals": 9,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 2.900117004052737,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc",
+      "name": "testicle",
+      "symbol": "00",
+      "balance": 94.5,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.43779881346010463,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL",
+      "name": "unc",
+      "symbol": "00",
+      "balance": 60,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.45343334381615497,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj",
+      "name": "unstable coin",
+      "symbol": "AI",
+      "balance": 28.674253,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.42291511306357865,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z",
+      "name": "SILLY",
+      "symbol": "SILLY",
+      "balance": 15,
+      "decimals": 9,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 1460.364555851726,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP",
+      "name": "Flat Eric",
+      "symbol": "mɔ",
+      "balance": 148.83,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.5971155711015318,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap",
+      "name": "TRUMPCZ",
+      "symbol": "TRUMPCZ",
+      "balance": 38,
+      "decimals": 9,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 17877.704493062673,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF",
+      "name": "ASTEROID",
+      "symbol": "mɔ",
+      "balance": 441.44,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.624465573442912,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    },
+    {
+      "mint": "5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h",
+      "name": "PsyopAnime",
+      "symbol": "PsyopAnime",
+      "balance": 5125.309271,
+      "decimals": 6,
+      "priceUsd": null,
+      "valueUsd": null,
+      "marketCapUsd": null,
+      "fdvUsd": null,
+      "liquidityUsd": 0.000795838056761113,
+      "volume24hUsd": 0,
+      "priceChange24hPct": null,
+      "source": "GeckoTerminal API (CoinGecko)",
+      "sourceUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/336FpfWD8os1dKR9ggTT7reASqyAzSZ2Mbf7dRxEr3EA,FodTA3efDbC9d9DdSdYkHVfm9NRgdjGVP3CJMxueepGx,4UcyNEVvGS964HQew4yL4DhYpwFKmBkN3mCLoAtDJQdG,78Du2mP8f3wywnsKTYxqdycPe6grrSvLirSnsfxepump,48PcWeDHdPXfPe2zpAsMPa3EwZcDRdWLJVfrchRDXL72,9DgTGomXiY65AWJf66nQRtRwhKzdamkDh9gT1VcQgtLE,DkUvV71rRgB63QEbFyRnoPbAbXxZsZBeXAWALRhFpbDR,CsAuvDpNZ8TSAsrtAiirUqKB1MxazqoVvY1AfFgsJseX,96cmsckRt8sxdUhQ6VqVd6kVemfygaBPbYzyNve9wwxY,4rYNVRQCv24s3yztFd9Tuiz6nvYNo6jkPiLYGzChWyFX,8hsrFmWkUkKo6kN97cqPaTVUBHe9X2QCiyQ2RuFwKgxW,8i2B5f2cVVVnvmzUxuc3qL9w2PDVB3jZwxEH78Q1tJQv,FMMqsxKuP7PiCYG7dRhedWoNFfFGfUpXKRGZ5Fvgscaa,7e9hr9ZzX8D4jkarBEsTigSuV3LnCWmkwdhbP3APmoon,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,BtNh2Xb2SJb8XoXDLtWrfHN7rGWCFcdTCjScBbvHGpnS,sYtaTRPiiMAG47mnixtzp8knKMbbix5zAshyUAr23Ka,BooPJCYxrWyL2ezSRKNM7sGGnGA6TL5U1trkcumdtX7V,3ECHvmkpeCjxFigk5BAiH2xRpXe7mt3n6NABDDQJcEM4,Eyina3Cy5auLDYNCxPmqjwPTzxmTtpM2UWz5pE8s2Rnk,Ev8Ywaf66RmpBKG2gDgrPN5NXTy6EfTUV5xC6wasrisc,DyyTnxWyTKkEsmEe2rv1PvBhMtg2SdXDfRzhyHoajUGL,EHgfTKspg91HNmjJToMx2hKY12EdUUv4K9daRqPxLbyj,Gap6xjPQz8MMZaznweDucYZHC7WnM2neVJkPaWcfua3z,2YPSzfzUQsEZtCcyW47NyKn5s7hTsKguPnmUGMWGTWcP,8p69n3xv9pTes4HXnrbvGnijMzNtFAjKvRaXsbHRBXap,9wem4h7XisEUFwmH6odVzwnxjJsV8ZCLTCsaeSauaSYF,5c8wX4tUNaccEuRRZerqVXhyNT5cnEiM2nPwrkTLef3h,SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH,TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "classification": {
+        "tier": "unpriced",
+        "isLongTail": true,
+        "flags": [
+          "no active pool found on CoinGecko onchain data"
+        ]
+      }
+    }
+  ],
+  "totals": {
+    "tokenCount": 63,
+    "longTailCount": 61,
+    "pricedValueUsd": 13.211834409426498
+  }
+}
